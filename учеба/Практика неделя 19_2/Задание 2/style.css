@@ -1,0 +1,14 @@
+body{
+    margin: 0;
+  }
+  .text{
+    font-size: 60px;
+    text-align: center;
+    text-decoration: underline;
+  }
+  .dot{
+    margin: 0;
+    font-size: 260px;
+    position: absolute;
+    z-index: 100;
+  }

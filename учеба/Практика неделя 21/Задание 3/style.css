@@ -1,0 +1,22 @@
+body{
+margin: 0;}
+img{
+width: 200px;
+height: 200px;
+}
+.div{
+display: flex;
+justify-content: center;
+width: 100%;
+height: 40%;
+}
+
+button{
+width: 20%;
+height:120px;
+font-size: 50px;
+margin-top: 50px;
+color: green;
+background-color: grey;
+margin-left: 40%;
+}

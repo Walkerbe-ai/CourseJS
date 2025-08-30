@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Задание 1</title>
+</head>
+<body>
+  <p class="sys_enter">Вход в систему</p>
+  <div class="line">
+    <p class="login">Авторизуйтесь</p>
+    <form action="#">
+      <div class="form_input"><input type="text" name="login" value="Name"></div>
+      <div class="form_input"><input type="password" name="password" value="Password"></div>
+    </form>
+  </div>
+  <script>
+    let paragraph = document.getElementsByClassName("sys_enter")[0];
+    let paragraph2 = document.getElementsByClassName("login")[0];
+    let intervalAuth = function(){
+      if(paragraph.style.color == "white")
+      {
+        paragraph.style.color = "blue";    
+      }
+      else {
+        paragraph.style.color = "white";
+      }
+    }
+    setInterval(intervalAuth, 1000);
+    let intervalText = function(){
+      if(paragraph2.textContent == "Авторизуйтесь")
+      {
+        paragraph2.textContent = "Введите логин и пароль";    
+      }
+      else {
+        paragraph2.textContent= "Авторизуйтесь";
+      }
+    }
+    setInterval(intervalText, 2000);
+    
+  </script>
+</body>
+</html>

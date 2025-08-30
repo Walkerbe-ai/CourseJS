@@ -1,0 +1,59 @@
+.b{
+    position: absolute;
+    z-index: -100;
+    height: 100%;
+    width: 100%;
+}
+
+body{
+    margin: 0;
+}
+
+.m{
+    position: absolute;
+    z-index: 1;
+    height: 200px;
+    width: 200px;
+}
+
+#min1{
+    left: 10%;
+    bottom: 40%;
+}
+
+#min2{
+    bottom: 13%;
+    left: 35%;
+}
+
+#min3{
+    right: 30%;
+    top: 30%;
+}
+
+#min4{
+    right: 13%;
+    bottom: 27%;
+}
+
+#orc1{
+    left: 100px;
+    bottom: 37%;
+
+}
+
+#orc2{
+    bottom: 13%;
+    left: 25%;
+}
+
+#orc3{
+    right: 40%;
+    top: 29%;
+}
+
+#orc4{
+    right: 20%;
+    bottom: 27%;
+}
+

@@ -1,0 +1,19 @@
+body {
+    background-color: darkolivegreen;
+    margin: 0;
+    text-align: right;
+}
+div {
+    display: flex;
+    justify-content: flex-start;
+}
+img {
+    width: 20%;
+}
+p{
+color: yellow;
+font-weight: bold;
+}
+#space{
+    margin-left: auto;
+}

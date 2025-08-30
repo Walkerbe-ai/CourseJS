@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Задание 2</title>
+</head>
+<body>
+    <div class="character_line">
+        <h1 class="race_title" id="humans_text">Люди</h1>
+        <img src="res/battleground 1.png" alt="Фон" class="background">
+        <img src="res/HumanF1.png" alt="Человек1" class="human_char" id="human1">
+        <img src="res/HumanM1.png" alt="Человек2" class="human_char" id="human2">
+        <img src="res/HumanF2.png" alt="Человек3" class="human_char" id="human3">
+        <img src="res/HumanM2.png" alt="Человек4" class="human_char" id="human4">
+        <img src="res/HumanF3.png" alt="Человек5" class="human_char" id="human5">
+        <img src="res/HumanM3.png" alt="Человек6" class="human_char" id="human6">
+    </div>
+    
+    <script>
+        let human = document.getElementsByClassName("human_char");
+        
+        let number = 0;
+        let humanAnimation = function(){
+            for (let i = 0; i < human.length; i++) {
+                if(i == number){
+                    human[i].style.zIndex = 200;
+                    human[i].style.width = `300px`;
+                    human[i].style.height = `300px`;
+                    human[i].style.border = `5px solid blue`;
+                }
+                else{
+                    human[i].style.zIndex = 100;
+                    human[i].style.width = `200px`;
+                    human[i].style.height = `200px`;
+                    human[i].style.border = `none`;
+                }
+                
+            }
+            if(number == human.length-1){
+                number = 0;
+            }
+            else{
+            number++;
+            }
+        }
+        setInterval(humanAnimation, 1000)
+        
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,13 @@
+h1, div {
+    background-color: grey;
+    text-align: center;
+}
+
+div {
+    display: flex;
+    justify-content: space-around;
+}
+
+h1 {
+    font-weight: bold;
+}

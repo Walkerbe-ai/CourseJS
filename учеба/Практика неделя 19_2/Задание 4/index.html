@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Задание 4</title>
+</head>
+<body>
+  <div style="display: flex; justify-content: center; margin-top: 100px;">
+    <img src="res/Chest_1.png" alt="" class="chest" id="chest1" onclick="openChest(0)">
+    <img src="res/Chest_1.png" alt="" class="chest" id="chest2" onclick="openChest(1)">
+    <img src="res/Chest_1.png" alt="" class="chest" id="chest3" onclick="openChest(2)">
+  </div>
+  
+  <script>
+    function getRandomInt(min, max) {
+      return Math.floor(Math.random() * (max - min + 1) + min);
+    }
+  
+    const images = document.getElementsByClassName('chest');
+  
+    function openChest(chestNumber) {
+      const result = `res/Chest_${getRandomInt(2, 4)}.png`;
+      images[chestNumber].src = result;
+  
+      // Обновляем остальные сундуки
+      for (let i = 0; i < images.length; i++) {
+        if (i !== chestNumber) {
+          images[i].src = `res/Chest_${getRandomInt(2, 4)}.png`;
+        }
+      }
+  
+      setTimeout(function () {
+        if (result === "res/Chest_2.png") {
+          alert("Вы проиграли.");
+        } else {
+          openNextChest();
+        }
+      }, 1000);
+    }
+  
+    function openNextChest() {
+      const chestNumber = prompt("Какой сундук откроем? 1-3");
+      if (chestNumber >= 1 && chestNumber <= 3) {
+        openChest(parseInt(chestNumber) - 1);
+      } else {
+        alert("Неверный ввод. Введите число от 1 до 3.");
+      }
+    }
+  
+    // Вызываем функцию после загрузки страницы
+    window.onload = function () {
+      openNextChest();
+    };
+  </script>
+  
+  
+</body>
+</html>

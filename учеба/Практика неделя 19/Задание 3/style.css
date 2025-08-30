@@ -1,0 +1,51 @@
+body{
+    margin: 0;
+  }
+  .character_line{
+    width: 100%;
+    height: 100%;
+  }
+  .background{
+    position: relative;
+    width: 100%;
+    height: 500px;
+    z-index: -100;
+  }
+  .race_title{
+    width: 100%;
+    height: 100px;
+    margin: 0;
+    position: absolute;
+    font-size: 50px;
+    text-align: center;
+    z-index: 100;
+  }
+  #humans_text{
+    color: blue;
+  }
+  .human_char{
+    position: absolute;
+    top: 100px;
+    height: 200px;
+    width: 200px;
+    z-index: 100;
+    box-sizing: border-box;
+  }
+  #human1{
+    left: 20%;
+  }
+  #human2{
+    left: 30%;
+  }
+  #human3{
+    left: 40%;
+  }
+  #human4{
+    left: 50%;
+  }
+  #human5{
+    left: 60%;
+  }
+  #human6{
+    left: 70%;
+  }

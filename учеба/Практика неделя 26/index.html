@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="mocha.css">
+    <script src="mocha.js"></script> <!-- Фреймворк mocha -->
+    <script src="chai.js"></script> <!-- Библиотека chai -->
+
+    <script>
+    mocha.setup('bdd'); // Устанавливаем режим тестирования
+    var assert = chai.assert; // Переменная обработки результата
+    </script>
+</head>
+<body>
+    <script>
+       function UpdateOperand(operand,dot,num)
+        {
+            let operand1 = operand; 
+            if(operand1 == "0" || operand1 == " ")
+            {
+                //Точка не может быть началом числа
+                if(num != ".")
+                {
+                    operand1 = num;
+                }
+            }
+            else
+            {
+                //Количество точек в числе не более одной
+                if((dot==false && num == ".") || num != ".")
+                {
+                    operand1 += String(num);
+                    //Подтверждение ввода точки
+                    if(num == ".")
+                        dot = true;
+                }
+            }
+            return operand1;
+        }
+        
+        function SetOperator(oldOperator, newOperator)
+        {
+            let operator = oldOperator;;
+            //Запрет на ввод новых операторов до сборса
+            if(oldOperator == "")
+            {
+                operator = newOperator;
+                return operator;
+            }
+            return operator;
+        }
+        
+        function Reset(updateDisplay)
+        {
+            operand1 = "0";
+            operand2 = "";
+            operator = "";
+            dot = false;
+            return true;
+        }
+        
+        function Result(operand2,operand1, operator)
+        {
+            if(operator == "+")
+                operand1 = operand2 + operand1;
+            if(operator == "-")
+                operand1 = operand2 - operand1;
+            if(operator == "*")
+                operand1 = operand2 * operand1;
+            if(operator == "/")
+                operand1 = operand2 / operand1;
+            return operand1;
+            //Сбрасываем переменные не обновляя дисплей
+            //Видим итоговый результат
+        }
+    </script>
+    <div id="mocha"></div>
+    <script src="test.js"></script>
+    <script>
+        mocha.run(); //Запуск автоматического тестирования
+    </script>
+</body>
+</html>

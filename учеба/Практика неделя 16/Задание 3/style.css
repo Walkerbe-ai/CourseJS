@@ -1,0 +1,25 @@
+.b{
+font-weight: bold;
+}
+
+.del{
+text-decoration: line-through;
+}
+
+.u{
+text-decoration: underline;
+}
+
+.i{
+font-style: italic;
+}
+
+.sub{
+vertical-align: sub;
+font-size: 0.75em;
+}
+
+.sup{
+vertical-align: super;
+font-size: 0.75em;
+}

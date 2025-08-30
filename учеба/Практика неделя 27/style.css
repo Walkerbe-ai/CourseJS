@@ -1,0 +1,134 @@
+@keyframes changeText1 {
+  from{
+      transform: translateX(-500px);
+  }
+  50%{
+      transform: translateX(500px);
+  }
+
+  to{
+      transform: translateX(-500px);
+  }
+}
+@keyframes changeText2 {
+  from{
+      transform: scale(0);
+  }
+  50%{
+      transform: scale(1);
+  }
+  to{
+      transform: scale(0);
+  }
+}
+@keyframes changeText3 {
+  from{
+      transform: scaleX(1);
+  }
+  50%{
+      transform: scaleX(-1);
+  }
+  to{
+      transform: scaleX(1);
+  }
+}
+@keyframes changeBorder {
+  from{
+      border: 20px solid green;
+  }
+  10%{
+      border: 20px solid red;
+  }
+  20%{
+      border: 20px solid yellow;
+  }
+  30%{
+      border: 20px solid black;
+  }
+  40%{
+      border: 20px solid blue;
+  }
+  50%{
+      border: 20px solid purple;
+  }
+  60%{
+      border: 20px solid pink;
+  }
+  70%{
+      border: 20px solid grey;
+  }
+  80%{
+      border: 20px solid white;
+  }
+  90%{
+      border: 20px solid aqua;
+  }
+  
+  to{
+      border: 20px solid green;
+  }
+}
+
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+.bg{
+position: absolute;
+width: 100%;
+height: 100%;
+z-index: -100;
+}
+
+.img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50px;
+
+  transition-property: height, width;
+  transition-duration: 1s; 
+}
+
+.img:hover{
+  height: 300px;
+  width: 300px;
+  
+  animation-name: changeBorder;
+  animation-duration: 5s;
+  animation-iteration-count: infinite;
+}
+
+div{
+display: flex;
+justify-content: center;
+gap: 20px;
+}
+
+h2{
+text-align: center;
+font-size: 50px;
+height: 100px;
+}
+
+#humans {
+  color: yellow;
+  animation-name: changeText1;
+  animation-iteration-count: infinite;
+  animation-duration: 5s;
+}
+
+#elfs {
+  color: green;
+  animation-name: changeText2;
+  animation-iteration-count: infinite;
+  animation-duration: 5s;
+}
+
+#dwarfs {
+  color: blue;
+  animation-name: changeText3;
+  animation-iteration-count: infinite;
+  animation-duration: 5s;
+}

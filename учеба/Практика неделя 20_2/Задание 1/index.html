@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Задание 1</title>
+</head>
+<body>
+    <img src="res/battleground.png" class="battleground" alt="Задний фон зелёного цвета">
+
+    <h1>Выбери персонажа</h1>
+    <div>
+        <img src="res/Goblin/Main.png" alt="Орк" id="orc1" class="personaj" onclick="imageClick(0)">
+        <img src="res/Golem/Main.png" alt="Орк" id="orc2" class="personaj" onclick="imageClick(1)">
+        <img src="res/Minotaur/Main.png" alt="Орк" id="orc3" class="personaj" onclick="imageClick(2)">
+    </div>   
+
+    <div>
+        <img src="res/Empty.png" class="areaAnimation" alt="область анимации">
+    </div>
+    
+    <div>
+        <button class="button" onclick="startAnimation(0)">Стоит</button>
+        <button class="button" onclick="startAnimation(1)">Ходит </button>
+        <button class="button" onclick="startAnimation(2)">Бьёт</button>
+    </div> 
+    
+
+    <script src="index.js"></script>
+</body>
+
+
+​
+</html>

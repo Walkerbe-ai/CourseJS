@@ -1,0 +1,36 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.group-container {
+  background-color: grey; 
+}
+
+.div {
+  width: 100px;
+  height: 100px;
+  color: white;
+  margin-bottom: 10px;
+}
+
+h1 {
+  color: greenyellow;
+  background-color: black;
+}
+
+.aqua{
+  width: 400px;
+  background-color: aqua;
+  height: 100px;
+  color: white;
+  margin-bottom: 10px;
+}
+
+.blue{
+    width: 200px;
+    background-color: blue;
+    height: 100px;
+    color: white;
+    margin-bottom: 10px;
+}

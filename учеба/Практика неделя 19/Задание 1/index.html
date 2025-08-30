@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Задание 1</title>
+</head>
+<body>
+    <div>
+      <p>Красный текст по центру. Размер: 40 пикселей.</p>
+      <p>Оранжевый текст справа. Размер: 25 пикселей.</p>
+      <p>Желтый текст слева. Размер можно выбрать самому.</p>
+      <p>Зеленый зачеркнутый текст.</p>
+      <p>Голубой текст курсивом. Размер: 30 пикселей.</p>
+      <p>Синий жирный текст. Размер: 60 пикселей.</p>
+      <p>Фиолетовый подчеркнутый текст. Размер: 30 пикселей.</p>
+    </div>
+    
+    <script>
+        let paragraph = document.getElementsByTagName("p");
+        console.log(paragraph);
+        paragraph[0].style.textAlign = "center";
+        
+        let massivColor = ["red", "orange","yellow" ,"green", "aqua", "blue", "purple"];
+        let massivSize = [40, 25, 24, 16, 30 , 60, 30];
+    
+        for (let i = 0; i < paragraph.length; i++) {
+            paragraph[i].style.color = massivColor[i];
+            paragraph[i].style.fontSize = `${massivSize[i]}px`;
+        }
+        
+        paragraph[1].style.textAlign = "right";
+        paragraph[2].style.textAlign = "left";
+        paragraph[3].style.textDecoration = "line-through";
+        paragraph[4].style.fontStyle = "italic";
+        paragraph[5].style.fontWeight = "bold";
+        paragraph[6].style.textDecoration = "underline";
+
+    </script>
+  </body>
+
+</html>

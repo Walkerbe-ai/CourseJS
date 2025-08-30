@@ -1,0 +1,11 @@
+let name1 = "Юрий";
+let name2 = "Светлана";
+let distance1 = 1222;
+let distance2 = 2424;
+let speed1 = 6;
+let speed2 = 10;
+let time1 = distance1/speed1;
+let time2 = distance2/speed2;
+if(time1 < time2)console.log(name1, "пробежит дистанцию быстрее, чем ", name2);
+else if(time1 == time2)console.log(name1, "пробежит одинаково с ", name2);
+else console.log(name2, "пробежит дистанцию быстрее, чем ", name1);

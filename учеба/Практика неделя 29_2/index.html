@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Freeman&display=swap" rel="stylesheet">
+</head>
+<body id="body">
+    <img src="Background/BackForest.png" class="b_forest">
+    <img src="Background/FrontForest.png" class="f_forest">
+    <img src="Background/Ground.png" class="ground">
+    <img src="Background/GroundDecor.png" class="decor">
+    <img src="Background/Front.png" class="front">
+    <p id="info" class="info">Счет: 0. Лучший результат: 0.</p>
+    <img src="Idle/Idle1.png" class="player" id="player">
+
+    <div class="buttons">
+        <button class="controll" id="left" type="button" onclick="SetAnimation(1,-1,-1)">Left</button>
+        <button class="controll" id="idle" type="button" onclick="SetAnimation(0,scale,0)">Stop</button>
+        <button class="controll" id="right" type="button" onclick="SetAnimation(1,1,1)">Right</button>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>

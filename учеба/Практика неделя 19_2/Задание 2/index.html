@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Задание 2</title>
+</head>
+<body>
+    <p class="text">Траектория полета</p>
+    <p class="dot">.</p>
+    <script>
+      const object = document.getElementsByClassName('dot')[0];
+      let shift = 10;
+      let isLeft = false;
+      let f = function(){
+          if(shift == 500){
+              isLeft = true;
+          
+          }
+          else if(shift == 0){
+              isLeft = false;
+
+          }
+          if(isLeft){
+              shift = shift - 10;
+          }
+          else{
+              shift = shift + 10;
+          }
+          object.style.left = `${shift}px`;
+          
+      }
+      setInterval(f, 50)
+  </script>
+  </body>
+  
+  
+</html>

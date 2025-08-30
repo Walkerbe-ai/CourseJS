@@ -1,0 +1,80 @@
+@font-face {
+    font-family: "Freeman";
+    src: url("res/Font/Freeman.ttf") format("truetype");
+    font-style: normal; 
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.bg {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+#page1 {
+    z-index: -100;
+}
+
+#page2 {
+    z-index: -80;
+}
+
+#page3 {
+    z-index: -70;
+}
+
+#page4 {
+    z-index: -60;
+}
+
+#page5 {
+    z-index: -50;
+}
+
+#golem {
+    position: absolute;
+    height: 600px;
+    width: 600px;
+    transform: translateY(200px) scaleX(1);
+}
+
+button {
+    width: 300px;
+    height: 80px;
+    background-color: yellow;
+    border: solid blue;
+    opacity: 0.5;
+    font-size: 50px;
+    font-family: "Freeman";
+}
+
+.buttons {    
+    position: absolute;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    transform: translateY(800px);
+
+}
+#left {
+    border-top-left-radius: 40px;
+    border-bottom-left-radius: 40px;
+}
+
+#right {
+    border-top-right-radius: 40px;
+    border-bottom-right-radius: 40px;
+}
+.rock {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    transform-origin: center;
+    z-index: -90; 
+}
